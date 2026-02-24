@@ -186,6 +186,7 @@ public class HTTPSenderImpl extends HTTPSender {
              */
             return HttpClientBuilder.create()
                     .setConnectionManager(connManager)
+                    .disableContentCompression()
                     .setConnectionManagerShared(true)
                     .build();
         }
