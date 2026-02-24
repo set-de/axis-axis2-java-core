@@ -30,7 +30,7 @@
 
     <groupId>org.apache.axis2</groupId>
     <artifactId>axis2</artifactId>
-    <version>2.0.1-SNAPSHOT</version>
+    <version>2.0.1-SET</version>
     <packaging>pom</packaging>
 
     <name>Apache Axis2 - Root</name>
